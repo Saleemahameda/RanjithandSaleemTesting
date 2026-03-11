@@ -1,0 +1,12 @@
+#BROWSER NAME
+browser=chrome
+
+#URL
+facebookurl=https://www.facebook.com/
+demourl=https://www.demoblaze.com/
+
+#USER DATAS
+useremail=Velan@gmail.com
+userPassword=VElan@789
+demouser=test.vidyasara
+demopassword=test@123

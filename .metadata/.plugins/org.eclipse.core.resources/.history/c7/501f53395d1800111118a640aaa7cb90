@@ -1,0 +1,42 @@
+package com.pageObjectModel;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+import com.interfaceElement.DemoLoginPageElements;
+import com.resuableclass.BaseClass;
+import com.utility.FileReaderManager;
+
+public class DemoLoginPageModel extends BaseClass implements DemoLoginPageElements{
+
+    @FindBy(id = login_id)
+    private WebElement login;
+
+    @FindBy(id = username_id)
+    private WebElement user;
+
+    @FindBy(id = password_id)
+    private WebElement password;
+
+    @FindBy(xpath = loginBtn_xpath)
+    private WebElement loginBtn;
+
+    //constructor
+    public DemoLoginPageModel() {
+        PageFactory.initElements(driver, this);
+    }
+    FileReaderManager reader = new FileReaderManager();
+
+    public void getDemoLogin() throws InterruptedException {
+        elementClick(login);
+        implicitWait(40);
+        inputPassing(user,reader.getDataproperty("username");
+        inputPassing(password, reader.getDataproperty("demopassword"));
+        implicitWait(20);
+        elementClick(loginBtn);
+        
+    }
+
+
+}

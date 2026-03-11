@@ -1,0 +1,13 @@
+package com.pageObjectModel;
+
+import com.resuableclass.BaseClass;
+
+public class ProductSearchPage extends BaseClass implements com.interfaceElement.ProductSearchPage {
+	
+	
+	
+	
+	
+	
+
+}

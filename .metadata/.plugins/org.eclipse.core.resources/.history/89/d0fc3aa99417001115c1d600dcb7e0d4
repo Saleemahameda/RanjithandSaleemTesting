@@ -1,0 +1,23 @@
+package com.runner;
+
+
+	import org.openqa.selenium.By;
+
+	public class TestRunner1 extends Base_Class {
+
+	    public static void main(String[] args) throws Throwable {
+
+	        FileReaderManager reader = new FileReaderManager();
+
+	        browserlaunch(reader.getDataproperty("browser"));
+	        urlLaunch(reader.getDataproperty("demourl"));
+
+	        DemoLoginPageModel loginpage = new DemoLoginPageModel();
+	        loginpage.getDemoLogin();
+
+	        //
+	    }
+	}
+	
+	
+}

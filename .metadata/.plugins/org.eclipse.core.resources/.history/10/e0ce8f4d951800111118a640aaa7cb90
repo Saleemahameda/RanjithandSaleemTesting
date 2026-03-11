@@ -1,0 +1,51 @@
+package com.pageObjectManger;
+
+import com.pageObjectModel.LoginPageModel;
+import com.pageObjectModel.ProductSearchPage;
+import com.utility.FileReader;
+
+
+
+
+public class PageObjectManager {
+	
+	private  static PageObjectManager manager;
+	//private AddToCartPageModel cart;
+	private FileReader reader;
+	private LoginPageModel login;
+	private ProductSearchPage product;
+
+	
+	private PageObjectManager() {
+		
+	}
+
+    public static PageObjectManager getPageObjectManager() {
+        if (manager == null) {
+        	manager = new PageObjectManager();
+        }
+        return manager;
+    }
+
+    public LoginPageModel getLoginPageManager() {
+        if (login == null) {
+            login = new LoginPageModel();
+        }
+        return login;
+    }
+    public ProductSearchPage getProductSearchPageManager() {
+        if (product == null) {
+        	product = new ProductSearchPage();
+        }
+        return product;
+    }
+    
+    public FileReader getFileReaderManager() {
+        if (reader == null) {
+        	reader = new FileReader();
+        }
+        return reader;
+    }
+
+}
+   

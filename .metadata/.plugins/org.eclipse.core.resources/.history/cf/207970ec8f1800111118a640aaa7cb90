@@ -1,0 +1,40 @@
+package com.pageObjectModel;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+import com.interfaceElement.ProductSelectPageElements;
+import com.resuableclass.BaseClass;
+import com.utility.FileReader;
+
+public class ProductSearchPage extends BaseClass implements ProductSelectPageElements {
+	
+	
+	    @FindBy(xpath = laptop_xpath)
+	    private WebElement laptop;
+
+	    @FindBy(xpath = sony_xpath)
+	    private WebElement sony_click;
+
+	    @FindBy(xpath = addtocart_xpath)
+	    private WebElement addToCart;
+
+	    public ProductSearchPage() {
+	        PageFactory.initElements(driver, this);
+	    }
+
+	    public void addToCart() throws InterruptedException {
+
+	        clickOnElement(laptop);
+	        clickOnElement(sony_click);
+
+	        explicitwait(addToCart, 10, "Visible");
+
+	        clickOnElement(addToCart);
+
+	        alertAccept();
+
+	    }
+
+	}

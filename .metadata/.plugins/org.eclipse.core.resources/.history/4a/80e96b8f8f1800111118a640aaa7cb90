@@ -1,0 +1,44 @@
+package com.pageObjectModel;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+import com.interfaceElement.ProductSelectPageElements;
+import com.resuableclass.BaseClass;
+import com.utility.FileReader;
+
+public class ProductSearchPage extends BaseClass implements ProductSelectPageElements {
+	
+	@FindBy(id = Loginuser_id)
+	  private WebElement Assert;
+	
+	@FindBy(xpath = Product_xpath)
+	  private WebElement computer;
+	
+	@FindBy(xpath = MACBOOK_AIR_LINK)
+	  private WebElement Mac;
+	
+	
+	
+	public ProductSearchPage () {
+		
+		PageFactory.initElements(driver, this);
+		
+	}
+	
+	FileReader readerManager = new FileReader();
+	
+	public void getProductclick()  {
+		
+		explicitWait(Assert, 30);
+		
+		//verifyText(Assert);
+		 
+		elementClick( computer);
+		implicitWait(4);
+		elementClick( Mac);
+		
+	}
+
+}

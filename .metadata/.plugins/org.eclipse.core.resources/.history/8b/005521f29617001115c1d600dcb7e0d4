@@ -1,0 +1,22 @@
+package com.runner;
+import com.Maven_Project.Base_Class;
+import com.pageObjectModel.DemoLoginPageModel;
+import com.utility.FileReaderManager;
+
+	public class TestRunner1 extends Base_Class {
+
+	    public static void main(String[] args) throws Throwable {
+
+	        FileReaderManager reader = new FileReaderManager();
+
+	        launchBrowser(reader.getDataproperty("browser"));
+	        launchUrl(reader.getDataproperty("demourl"));
+
+	        DemoLoginPageModel loginpage = new DemoLoginPageModel();
+	        loginpage.getDemoLogin();
+
+	        //
+	    }
+	}
+	
+	

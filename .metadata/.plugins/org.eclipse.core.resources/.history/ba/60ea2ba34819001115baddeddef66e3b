@@ -1,0 +1,26 @@
+package com.runner;
+
+import java.io.IOException;
+
+import com.pageObjectManger.PageObjectManager;
+import com.resuableclass.BaseClass;
+import com.utility.FileReader;
+
+public class TestClass extends BaseClass {
+
+    public static void main(String[] args) throws InterruptedException, IOException {
+
+        PageObjectManager.getPageObjectManager().getFileReaderManager();
+		launchBrowser(FileReader.getDataproperty("browser"));
+                  
+        PageObjectManager.getPageObjectManager().getFileReaderManager();
+		launchUrl(FileReader.getDataproperty("URL"));
+        
+        PageObjectManager.getPageObjectManager().getLoginPageManager().getLogin();
+        PageObjectManager.getPageObjectManager().getProductSearchPageManager().getProductSearchPage();
+        PageObjectManager.getPageObjectManager().getAddressInfo().getaddressBillingPage();
+        
+        
+    }
+    
+}

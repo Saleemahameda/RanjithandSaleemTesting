@@ -1,0 +1,19 @@
+package com.runner;
+
+import com.pageObjectManger.PageObjectManager;
+import com.resuableclass.BaseClass;
+import com.utility.FileReaderManager;
+
+public class TestRunner extends BaseClass{
+	
+	  public static void main(String[] args) throws Throwable {
+
+	        FileReaderManager reader = new FileReaderManager();
+
+	       browserlaunch(PageObjectManager.getPageObjectManager().getFileReaderManager().getDataproperty("browser"));
+	       
+
+	        
+	    }
+
+}

@@ -1,0 +1,37 @@
+package com.utility;
+
+import java.io.File;
+
+import org.apache.poi.ss.usermodel.Row;
+import org.apache.poi.ss.usermodel.Sheet;
+import org.apache.poi.ss.usermodel.Workbook;
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+import org.apache.poi.ss.usermodel.Cell;
+
+
+public class ReadExcelData {
+//	
+//	syntax ---> Flie file = new File("excelfilepath")
+//	       ---> Workbook book =new Xssfworbook(file)
+//	@throws IOExpection
+//	@throws invalidFormatExcpection
+//	
+	public static void getparticularcellData() {
+		try {
+			File file = new File(
+					"C:\\Users\\ranjith.raghavan\\OneDrive - HTC Global Services, Inc\\Documents\\DataDriven_IPT.xlsx");
+			Workbook book = new XSSFWorkbook(file);
+			Sheet sheet = book.getSheet("Sheet1");
+			Row row =sheet.getRow(0);
+			Cell cell = row.getCell(0);
+
+		} catch (Exception e) {
+
+			e.printStackTrace();
+		}
+		
+		
+
+	}
+
+}

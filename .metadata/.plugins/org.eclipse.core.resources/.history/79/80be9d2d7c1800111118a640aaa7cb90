@@ -1,0 +1,43 @@
+package com.pageObjectManger;
+
+private AddToCartPageModel cart;
+private FileReaderManager reader;
+private LoginPageModel login;
+private ProductSearchPageModel product;
+
+public class PageObjectManager {
+	
+	private PageObjectManager() {
+        // Private constructor to enforce singleton pattern
+    }
+
+    public static PageObjectManager getPageObjectManager() {
+        if (manager == null) {
+            manager = new PageObjectManager();
+        }
+        return manager;
+    }
+
+    public LoginPageModel getLoginPageManager() {
+        if (login == null) {
+            login = new LoginPageModel();
+        }
+        return login;
+    }
+
+//    public ProductSearchPageModel getProductSearchPageManager() {
+//        if (product == null) {
+//            product = new ProductSearchPageModel();
+//        }
+//        return product;
+//    }
+//
+//    // Assuming similar getter for cart, based on the snippet
+//    public AddToCartPageModel getAddToCartPageManager() {
+//        if (cart == null) {
+//            cart = new AddToCartPageModel();
+//        }
+//        return cart;
+//    }
+
+}

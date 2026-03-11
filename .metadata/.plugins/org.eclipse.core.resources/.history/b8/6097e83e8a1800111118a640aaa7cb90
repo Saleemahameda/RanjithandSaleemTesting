@@ -1,0 +1,14 @@
+package com.interfaceElement;
+
+public interface ProductSelectPageElements {
+	
+	
+	String Loginuser_id = "nameofuser";
+
+	String Product_xpath = "//a[text()='Laptops']";
+
+	String MACBOOK_AIR_LINK = "//a[text()='MacBook Air']";
+
+	String AddtoCart
+
+}

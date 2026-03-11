@@ -1,0 +1,31 @@
+package com.runner;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import com.resuableclass.BaseClass;
+import com.utility.ReadExcelData;
+
+public class Youtube extends BaseClass {
+	
+	
+public static void main(String[] args)  {
+		
+		WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		
+		driver.get("https://www.youtube.com/");
+		implicitWait(30);
+		String search = ReadExcelData.getparticularcellDataAfter(6,0);
+		driver.findElement(By.xpath("//input[@name='search_query']")).sendKeys(search);
+		implicitWait(30);
+		driver.findElement(By.xpath("//button[@title='Search']")).click();
+		takeScreenShots();
+		
+		
+	}
+
+
+
+}

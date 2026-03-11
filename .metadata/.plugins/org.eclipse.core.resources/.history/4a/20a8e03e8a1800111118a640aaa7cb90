@@ -1,0 +1,14 @@
+package com.interfaceElement;
+
+public interface ProductSearchPageElements {
+	String Loginuser_id = "nameofuser";
+
+	String Product_xpath = "//a[text()='Laptops']";
+
+	String MACBOOK_AIR_LINK = "//a[text()='MacBook Air']";
+
+	String SONY_VAIO_15_LINK = "//a[text()='Sony Vaio 15']";
+
+	String SONY_VAIO_15_TEXT = "Sony Vaio 15";
+
+}

@@ -1,0 +1,60 @@
+package com.pageObjectManger;
+
+import com.pageObjectModel.LoginPageModel;
+import com.utility.FileReaderManager;
+
+
+
+public class PageObjectManager {
+	
+	private  static PageObjectManager manager;
+	private AddToCartPageModel cart;
+	private FileReaderManager reader;
+	private LoginPageModel login;
+	private ProductSearchPageModel product;
+
+	
+	private PageObjectManager() {
+		
+	}
+
+    public static PageObjectManager getPageObjectManager() {
+        if (manager == null) {
+        	manager = new PageObjectManager();
+        }
+        return manager;
+    }
+
+    public LoginPageModel getLoginPageManager() {
+        if (login == null) {
+            login = new LoginPageModel();
+        }
+        return login;
+    }
+
+    
+    
+    public FileReaderManager getFileReaderManager() {
+        if (reader == null) {
+        	reader = new FileReaderManager();
+        }
+        return reader;
+    }
+
+    
+//    public ProductSearchPageModel getProductSearchPageManager() {
+//        if (product == null) {
+//            product = new ProductSearchPageModel();
+//        }
+//        return product;
+//    }
+//
+//    // Assuming similar getter for cart, based on the snippet
+//    public AddToCartPageModel getAddToCartPageManager() {
+//        if (cart == null) {
+//            cart = new AddToCartPageModel();
+//        }
+//        return cart;
+//    }
+
+}

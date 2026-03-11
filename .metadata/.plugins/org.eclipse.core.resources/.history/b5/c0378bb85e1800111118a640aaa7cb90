@@ -1,0 +1,27 @@
+package com.runner;
+
+import com.pageObjectModel.DemoLoginPageModel;
+import com.resuableclass.BaseClass;
+import com.utility.FileReaderManager;
+
+public class TestRunner extends BaseClass{
+	
+	  public static void main(String[] args) throws Throwable {
+
+	        FileReaderManager reader = new FileReaderManager();
+
+	        launchBrowser(reader.getDataproperty("browser"));
+	        launchUrl(reader.getDataproperty("URL"));
+
+	        DemoLoginPageModel loginpage = new DemoLoginPageModel();
+	        loginpage.getDemoLogin();
+	        
+            implicitWait(300);
+	        takeScreenShots();
+	   
+	        //closeOrQuit("quit");
+
+	        
+	    }
+
+}

@@ -1,0 +1,24 @@
+package com.runner;
+
+package com.runner;
+
+import java.io.IOException;
+
+import com.pageObjectManger.PageObjectManager;
+import com.resuableclass.BaseClass;
+
+public class TestClass extends BaseClass {
+
+    public static void main(String[] args) throws InterruptedException, IOException {
+
+        launchBrowser(PageObjectManager.getPageObjectManager()
+                .getFileReader()
+                .getDataproperty("browser"));
+
+        launchUrl(PageObjectManager.getPageObjectManager()
+                .getFileReader()
+                .getDataProperty("url"));
+        
+    }
+    
+}

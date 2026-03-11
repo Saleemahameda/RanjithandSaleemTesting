@@ -1,0 +1,59 @@
+package com.Maven_Project;
+
+package com.framework;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.testng.Assert;
+
+public class LoginTest extends Base_Class {
+
+    public static void main(String[] args) {
+
+        try {
+
+            // 1. Launch Browser
+            browserLaunch("chrome");
+
+            // 2. Launch URL
+            launchUrl("https://example.com/login");
+
+            // 3. Locate Elements
+            WebElement username = driver.findElement(By.id("username"));
+            WebElement password = driver.findElement(By.id("password"));
+            WebElement loginBtn = driver.findElement(By.id("login"));
+
+            // 4. Pass Input
+            passInput(username, "admin");
+            passInput(password, "admin123");
+
+            // 5. Click Login
+            clickOnElement(loginBtn);
+
+            // 6. Explicit Wait for Title
+            explicitWait(username, 10, "Title");
+
+            // 7. Fetch Title
+            fetchTitle();
+
+            // 8. Screenshot
+            takeScreenshot();
+
+            // 9. Validate Title
+            String actualTitle = driver.getTitle();
+            Assert.assertTrue(actualTitle.contains("Dashboard"), 
+                    "Login Failed - Dashboard not loaded");
+
+            System.out.println("Login Successful");
+
+        } catch (Exception e) {
+
+            Assert.fail("ERROR: OCCURED DURING LOGIN EXECUTION");
+
+        } finally {
+
+            // 10. Terminate Browser
+            browserTermination();
+        }
+    }
+}

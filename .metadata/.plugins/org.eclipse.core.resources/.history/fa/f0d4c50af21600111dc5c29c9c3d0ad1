@@ -1,0 +1,39 @@
+package com.Maven_Project;
+
+
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+
+public class LoginTest extends Base_Class {
+
+	public class TestClass extends Base_Class {
+
+	    public static void main(String[] args) {
+
+	        browserLaunch("chrome");
+	        launchUrl("https://testautomationpractice.blogspot.com/");
+	        WebElement element = driver.findElement(By.id("name"));
+	        passInput(element, "Automation");
+	        navigateToWindow("https://www.google.com/");
+	        navigateToFro("Back");
+	        navigateToFro("Forward");
+	        navigateToFro("Back");
+	        WebElement element2 = driver.findElement(By.id("alertBtn"));
+	        clickOnElement(element2);
+	        alertAcceptDismiss("Accept");
+	        WebElement element3 = driver.findElement(By.id("confirmBtn"));
+	        clickOnElement(element3);
+	        alertAcceptDismiss("Dismiss");
+	        WebElement element4 = driver.findElement(By.id("promptBtn"));
+	        clickOnElement(element4);
+	        implicitWait("Seconds", 10);
+	        promptAlert("Welcome to Automation", "Dismiss");
+	        currentUrl();
+	        fetchTitle();
+	        takeScreenshot();
+
+	        //closeWindow();
+	    }
+	}
+}
