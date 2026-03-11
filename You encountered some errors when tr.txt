@@ -1,0 +1,18 @@
+You encountered some errors when trying to save this record
+Cancellation Reason: You must select a cancelation reason before closing the policy.
+ 
+ 
+You encountered some errors when trying to save this record
+Premium, Policy Number, Agency Commission, Issuing Carrier, Billing Company, and Billing Type must be populated for the 
+Status to be Written (Sold). Billings must be inserted if Agency Bill.
+
+
+verify the Register page.
+verify the login page.
+verify the Book Cart page.
+verify the Categories functionality.
+verify the Order booking page.
+verify the payment page.
+Verify the Address details page.
+
+ 
